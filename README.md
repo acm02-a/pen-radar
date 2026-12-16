@@ -16,19 +16,19 @@ GitHub Actions.
 
 <!--DATA:START-->
 
-### 💵 Dólar hoy: **S/ 3.471**  🔻 -0.17%
+### 💵 Dólar hoy: **S/ 3.474**  ▪️ +0.09%
 
-_Última actualización: 2026-12-11 (automática vía GitHub Actions)_
+_Última actualización: 2026-12-14 (automática vía GitHub Actions)_
 
 | Métrica | Valor |
 |---|---|
-| Tipo de cambio actual | S/ 3.4710 |
-| Variación vs. día anterior | -0.0060 (-0.17%) |
-| Tendencia | bajando |
+| Tipo de cambio actual | S/ 3.4740 |
+| Variación vs. día anterior | +0.0030 (+0.09%) |
+| Tendencia | estable |
 | Mínimo (30 días) | S/ 3.4040 |
 | Máximo (30 días) | S/ 3.4960 |
-| Promedio (30 días) | S/ 3.4534 |
-| Volatilidad (30 días, desv. est.) | 0.0263 |
+| Promedio (30 días) | S/ 3.4539 |
+| Volatilidad (30 días, desv. est.) | 0.0265 |
 
 ![Evolución USD/PEN](charts/usd_pen.png)
 
