@@ -1,15 +1,15 @@
 {
   "pair": "USD/PEN",
   "source": "BCRP (serie PD04640PD, TC venta)",
-  "date": "2026-12-28",
-  "rate": 3.504,
-  "change_abs": 0.006,
-  "change_pct": 0.172,
-  "trend": "subiendo",
+  "date": "2026-12-29",
+  "rate": 3.506,
+  "change_abs": 0.002,
+  "change_pct": 0.057,
+  "trend": "estable",
   "stats_30d": {
     "min": 3.404,
-    "max": 3.504,
-    "avg": 3.467,
-    "volatility": 0.027
+    "max": 3.506,
+    "avg": 3.4703,
+    "volatility": 0.0255
   }
 }
